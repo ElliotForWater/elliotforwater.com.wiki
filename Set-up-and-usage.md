@@ -2,7 +2,7 @@
 - [Nextjs](nextjs.org/) (based on [Reactjs](https://reactjs.org/)`)
 - [Typescript](https://www.typescriptlang.org/)
 - [Storybook](https://storybook.js.org/) - Develop UI components
-- [Jest](https://jestjs.io/) + `[Enzyme](https://enzymejs.github.io/enzyme/)` + [react testing Library](https://testing-library.com/docs/react-testing-library/intro/) - for unit tests (and tests in general)
+- [Jest](https://jestjs.io/) + [Enzyme](https://enzymejs.github.io/enzyme/) + [react testing Library](https://testing-library.com/docs/react-testing-library/intro/) - for unit tests (and tests in general)
 
 ## Requirement to run the project locally:
 To run the project you need to have install on your machine:
