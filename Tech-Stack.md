@@ -25,4 +25,5 @@ And we use `Postcss Plugins` to help us with some corner case.
 Forms are always particularly complex so we believe they deserve a section here, to give the chance to get to know the tool we use to make our life (and yours too, hopefully) easier
 - [react hook form](https://react-hook-form.com/) 
 
+## i18n - Internazionalization
 
