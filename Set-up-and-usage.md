@@ -30,5 +30,5 @@ Please go to `/.env.development` and read the comment and enable the line which 
 
 If you have that line enable, might also be that API are down, please wait a little bit and if you have this problem again, open an issue, we will support you as much as we can.
 
-
+To know more in deep which technologies we use please visit the [Tech Stack](https://github.com/ElliotForWater/efw-webapp/wiki/Tech-Stack) section of the wiki
 
