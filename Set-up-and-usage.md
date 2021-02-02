@@ -11,18 +11,20 @@ To run the project you need to have install on your machine:
 
 ## Set up:
 1_ on your local you can clone this repo: `git clone https://github.com/ElliotForWater/efw-webapp.git`
+
 2_ go in the just cloned repo and install packages: `cd efw-webapp/ && npm install`
 
 ### for development purpose:
 3_ in the same directory run: `npm run dev`
+
 3.A_ `go to localhost:3000`
 
-###to build the project:
+### to build the project:
 Before pushing your code and open a PR, please build the project and verify that no errors occurs.
 4_ `npm run build`
 5_ `npm run test`
 
-## If you would like to have an overview of ElliotForWater available UI Components, you can run storybook:
+### If you would like to have an overview of ElliotForWater available UI Components, you can run storybook:
 `npm run storybook`
 
 
