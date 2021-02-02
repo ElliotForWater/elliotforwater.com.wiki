@@ -24,7 +24,8 @@ Before pushing your code and open a PR, please build the project and verify that
 4_ `npm run build`
 5_ `npm run test`
 
-### If you would like to have an overview of ElliotForWater available UI Components, you can run storybook:
+### UI components overview:
+If you would like to have an overview of ElliotForWater available UI Components, you can run storybook:
 `npm run storybook`
 
 
