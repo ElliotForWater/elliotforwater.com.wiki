@@ -24,7 +24,7 @@ We share the ElliotForWater Mark with the community for the purposes of open sou
 * Identify the ElliotForWater Marks as registered trademarks ®.
 The ElliotForWater Marks is registered by Elliot for Water Organisation LTD in a number of countries around the world.
 
-    “ElliotForWater are registered trademarks of Elliot for Water Organisation LTD. All Rights Reserved.”
+    “ElliotForWater is a registered trademark of Elliot for Water Organisation LTD. All Rights Reserved.”
 
 
 ## ElliotForWater Logo 
