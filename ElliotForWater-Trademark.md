@@ -13,3 +13,20 @@ Elliot For Water GmbH reserves the right to review all usage of the ElliotForWat
 ## General Rule: Permission Required
 As a rule, a Trademark Policy  is required in order to use ElliotForWater Marks. Except for the exceptions outlined below, this Policy does not count as “permission to use” any trademarks, and there are no “open source” pre-approved use cases. To request permission to use any ElliotForWater Mark, please email `info@elliotforwater.com`
 
+## General Usage:
+We share the ElliotForWater Mark with the community for the purposes of open source discussion, development and support of the ElliotForWater project and technology. We understand that such use is mostly for non-commercial purposes and therefore the use of the ElliotForWater Mark, without a license, is allow when used in a referential phrase only to describe the ElliotForWater project or the ElliotForWater code base, provided you comply with the following requirements:
+
+* The ElliotForWater Mark is used only to refer to the ElliotForWater project and/or technology
+* The ElliotForWater Mark is not used as part of your product or service name, as branding manner
+* The ElliotForWater Mark appears less prominent than your company or product name.
+* The reference to ElliotForWater does not create a sense of endorsement, sponsorship, or false association the ElliotForWater project, or the ElliotForWater community.
+* There is no commercial activity associated with the use of the ElliotForWater Mark, including the requirement of third-party commercial software or services
+* Identify the ElliotForWater Marks as registered trademarks ® .
+The ElliotForWater Marks is registered by xxx Inc. in a number of countries around the world / in just UK. ??
+Add the following attribution statement that identifies ElliotForWater Mark as the trademark owner:
+
+    “ElliotForWater are registered trademarks of xxx Inc. All Rights Reserved.”
+
+
+## ElliotForWater Logo 
+[include logo to download here]
